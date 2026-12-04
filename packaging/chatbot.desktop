@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Chatbot
+GenericName=Claude Chatbot
+Comment=A chatbot UI that uses your Claude API key to chat with Claude.
+Exec=chatbot
+Icon=internet-chat
+Terminal=false
+Categories=Network;Chat;
+Keywords=chat;chatbot;claude;ai;
+StartupWMClass=Chatbot
