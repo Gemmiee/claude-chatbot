@@ -80,6 +80,6 @@ At the top of `claude_chatbot.py` you can change:
 
 ## 💚 · ·  Built with
 
-- [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter)
-- [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python)
-# claude-chatbot
+- 🐍 Python
+- 🎨 [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) for the interface
+- 🧼 [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python)
